@@ -1,0 +1,15 @@
+{
+  "failure_patterns": [
+    {
+      "check": "key_point_coverage",
+      "reason": "The lesson omits an explicit description of the document ingestion step (splitting documents into chunks and indexing) and does not state that RAG does not guarantee every answer is correct.",
+      "attempt": 1
+    }
+  ],
+  "accepted_runs": [
+    {
+      "topic": "Introduction to RAG",
+      "attempt": 2
+    }
+  ]
+}

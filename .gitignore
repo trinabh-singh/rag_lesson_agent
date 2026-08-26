@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+outputs/final_lesson.md
+outputs/rejection_log.json
